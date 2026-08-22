@@ -1,7 +1,8 @@
 //  craete a array take int values dynamicaly and display.
 import java.util.*;
 
-public class Main
+public class DispArray
+
 {
     
 	public static void main(String[] args) {

@@ -1,0 +1,37 @@
+import java.util.*;
+public class Main
+{
+    
+	public static void main(String[] args) {
+	Scanner sc=new Scanner(System.in);
+	
+	System.out.println("Enter Array Size ");
+	int n=sc.nextInt();
+	
+	//initialize array with n size
+	int[] marks=new int[n];
+	
+	System.out.println("enter values =");
+	for(int i=0; i<n; i++)
+	{
+	    marks[i]=sc.nextInt();
+	}
+	
+	//initialize max to first element
+	int max=marks[0];
+	
+	
+	// loop through find max
+	for(int e:marks)
+	{
+	    if(e>max)
+	    {
+	    max=e;
+	   
+	    }
+	     
+	}
+	 // print max
+      System.out.println("maximum value ="+max);
+	}
+}
